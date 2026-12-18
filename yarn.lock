@@ -956,6 +956,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@langchain/langgraph-checkpoint@npm:^1.2.3":
+  version: 1.2.3
+  resolution: "@langchain/langgraph-checkpoint@npm:1.2.3"
+  peerDependencies:
+    "@langchain/core": ^1.1.48
+  checksum: ea3c78a175a3733129aeec5d4b15098fadc77f94f6e0c33d4d28a876113b851cda330cefbaa81426ed798551718af9687687adcf5f80c8c82ee31ea709d1dcb1
+  languageName: node
+  linkType: hard
+
 "@langchain/langgraph-sdk@npm:^1.16.0":
   version: 1.16.0
   resolution: "@langchain/langgraph-sdk@npm:1.16.0"
@@ -974,6 +983,27 @@ __metadata:
     react-dom:
       optional: true
   checksum: 8d8e285763cb540a75780a06bf2337a5bf233fb750bbad19f4b7423d725b14c3537030660c29c590d54522a56b644099b9e81af6f068c19c04c46020fec74457
+  languageName: node
+  linkType: hard
+
+"@langchain/langgraph-sdk@npm:~1.18.2":
+  version: 1.18.3
+  resolution: "@langchain/langgraph-sdk@npm:1.18.3"
+  dependencies:
+    "@langchain/protocol": ^0.0.21
+    "@types/json-schema": ^7.0.15
+    p-queue: ^9.0.1
+    p-retry: ^7.1.1
+  peerDependencies:
+    "@langchain/core": ^1.3.2
+    react: ^18 || ^19
+    react-dom: ^18 || ^19
+  peerDependenciesMeta:
+    react:
+      optional: true
+    react-dom:
+      optional: true
+  checksum: a09dc59eaefb5068f52b545fee81605ea17edaf3e5227b0bbca50a57cd0de024413bb7274f7c7d78b8567521298929b5dbc55399d8878be3798518c23adb74b1
   languageName: node
   linkType: hard
 
@@ -1004,7 +1034,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@langchain/langgraph@npm:^1.4.10, @langchain/langgraph@npm:^1.4.8":
+"@langchain/langgraph@npm:^1.4.10":
   version: 1.4.10
   resolution: "@langchain/langgraph@npm:1.4.10"
   dependencies:
@@ -1016,6 +1046,21 @@ __metadata:
     "@langchain/core": ^1.1.48
     zod: ^3.25.32 || ^4.2.0
   checksum: e386007f0c71e2bc5baa0558e5bcd7d08fff51cc2bf7fad95b2908a3883a96de47bf27e03adb653f94b245b1316c07a9cba75b1a54ea1bca3d5be1e54861f986
+  languageName: node
+  linkType: hard
+
+"@langchain/langgraph@npm:^1.7.5":
+  version: 1.8.1
+  resolution: "@langchain/langgraph@npm:1.8.1"
+  dependencies:
+    "@langchain/langgraph-checkpoint": ^1.2.3
+    "@langchain/langgraph-sdk": ~1.18.2
+    "@langchain/protocol": ^0.0.21
+    "@standard-schema/spec": 1.1.0
+  peerDependencies:
+    "@langchain/core": ^1.3.4
+    zod: ^3.25.32 || ^4.2.0
+  checksum: b3c014982066ffd7986493281820bbd21db386a50ead232fdcabdad238b6369acb0230e016d93d127937c78fd66255f2fc26d19fd43d9e0731fc5ac71fc2834a
   languageName: node
   linkType: hard
 
@@ -5090,7 +5135,7 @@ __metadata:
     clsx: ^2.1.1
     eslint: 9.39.5
     eslint-config-next: 16.3.6
-    langchain: ^1.5.9
+    langchain: ^1.6.12
     lucide-react: ^1.77.0
     next: ^16.4.5
     next-themes: ^0.4.6
@@ -5112,17 +5157,17 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"langchain@npm:^1.5.9":
-  version: 1.5.9
-  resolution: "langchain@npm:1.5.9"
+"langchain@npm:^1.6.12":
+  version: 1.6.12
+  resolution: "langchain@npm:1.6.12"
   dependencies:
-    "@langchain/langgraph": ^1.4.8
-    "@langchain/langgraph-checkpoint": ^1.1.3
-    langsmith: ">=0.5.0 <1.0.0"
-    zod: ^3.25.76 || ^4
+    "@langchain/langgraph": ^1.7.5
+    "@langchain/langgraph-checkpoint": ^1.2.3
+    langsmith: ">=0.11.0 <1.0.0"
+    zod: ^4.6.6
   peerDependencies:
-    "@langchain/core": ^1.2.8
-  checksum: 501d77eabb322c4e92c29eb3ff88a78a49b5b5e7a687df40e5be82d210d65613815f37e1c105ddbcb2742b16ecc65befe0c0a456a41e483bd293d9c2de6350f2
+    "@langchain/core": ^1.5.5
+  checksum: 8ca77ba28c14ca01ef7fee75768afee34e73b0dce2eb06cd0ada48193632725423c0f956b3992b5983a2508b185ee514bddca3ebc22624475f63ec6ce306d4ef
   languageName: node
   linkType: hard
 
